@@ -31,7 +31,7 @@ Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and po
 </p>
 
 <p class="publication-item">
-Denney, S. (2026). Persuading the nation: Liberal nationalist appeals in the United States, Germany, and South Korea. Under review at <em>Journal of Experimental Political Science</em>. <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
+Denney, S. (2026). Persuading the nation: Liberal nationalist appeals in the United States, Germany, and South Korea. Under review at <em>Journal of Experimental Political Science</em>. <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776920" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
 <p class="publication-item">

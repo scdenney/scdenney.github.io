@@ -32,7 +32,7 @@ permalink: /projects/
 <h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S. Governing Immigration by the Rules: Legal Procedure, Equal Treatment, and Public Support Across Four Countries. [Under review at <em>Comparative Political Studies</em>] — <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
-<li>Denney, S. Persuading the Nation: Liberal Nationalist Appeals in the United States, Germany, and South Korea. [Under review at <em>Journal of Experimental Political Science</em>] — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
+<li>Denney, S. Persuading the Nation: Liberal Nationalist Appeals in the United States, Germany, and South Korea. [Under review at <em>Journal of Experimental Political Science</em>] — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776920" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 </ul>
 </section>
 {% comment %} hidden 2026-12-02: only papers under review are shown
