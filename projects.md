@@ -29,18 +29,20 @@ permalink: /projects/
 <p>Immigration is one of the most contentious political issues in contemporary democracies, generating public backlash and policy instability. Traditional explanations of immigration attitudes focus on group threat and economic competition. Group threat theory holds that dominant groups react defensively when immigration challenges cultural identity, national character, or established hierarchies. Economic competition theory links attitudes to perceived individual or national economic risks. Recent work adds civic fairness, which argues that citizens evaluate immigration through moral principles of legal compliance and equal opportunity. These principles may outweigh group-based concerns and economic calculations.</p>
 <p>This project tests whether civic fairness overrides, complements, or conflicts with perceptions of threat and competition across different democratic contexts. It uses survey experiments in the United States, Germany, South Korea, and Singapore.</p>
 <section class="project-outputs" data-type="review">
-<h3>Papers Under Review</h3>
+<h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S. Governing Immigration by the Rules: Legal Procedure, Equal Treatment, and Public Support Across Four Countries. [Under review at <em>Comparative Political Studies</em>] — <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 <li>Denney, S. Persuading the Nation: Liberal Nationalist Appeals in the United States, Germany, and South Korea. [Under review at <em>Journal of Experimental Political Science</em>] — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
 </ul>
 </section>
+{% comment %} hidden 2026-12-02: only papers under review are shown
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., & Trummel, T. Civic Fairness and the Evaluation of Individual Immigrants. — <a href="/assets/preregistrations/civic-fairness/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
 </ul>
 </section>
+{% endcomment %}
 <section class="project-outputs" data-type="talk">
 <h3>Presentations</h3>
 <ul>
@@ -69,7 +71,7 @@ permalink: /projects/
 <p>This project sits at the intersection of digital humanities and social science, using text analysis and survey methods to study how national identity is constructed and transmitted through education. Working with a corpus of South Korean national history textbooks spanning from 1948 through 2016, collected from the National Institute of Korean History and the Georg Eckert Institute, the project covers the post-liberation authoritarian regimes and the democratic era, each presenting different grand narratives of the Korean nation.</p>
 <p>The project proceeds in two stages. First, we use AI-assisted text analysis to identify how the nation is narrated across different periods and what type of national identity is articulated in each era's textbooks. Second, we design a survey experiment that draws directly from these textbook-derived narratives, asking South Koreans to evaluate competing versions of the nation rather than respond to abstract hypotheticals. This design allows us to test whether individuals favor the version of the nation that reflects what they learned during their school years, as theories of long-run political socialization would predict.</p>
 <section class="project-outputs" data-type="review">
-<h3>Papers Under Review</h3>
+<h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., & van de Pol, A. Constructing the Nation: Identity and Historical Narratives in South Korean History Textbooks. [Under review at <em>Nations and Nationalism</em>] — <a href="https://github.com/aronvandepol/constructing-the-nationx" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6966183" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 </ul>
@@ -112,12 +114,14 @@ permalink: /projects/
 <li><a href="https://aiworkwatch.dais.ca/" target="_blank" rel="noopener noreferrer">AI Work Watch: Monitoring AI's Impact on Canada's Economy.</a> Public dashboard tracking how AI is changing work and jobs in Canada, benchmarked against the PC and internet eras, with data by sector, employment, and age group. The Dais, with the Future Skills Centre.</li>
 </ul>
 </section>
+{% comment %} hidden 2026-12-02: only papers under review are shown
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
 <li>Vu, V., Denney, S., Shahidi, F. V., & Jain, S. Adoption Without Disruption? Generative AI and the Changing Canadian Labour Market.</li>
 </ul>
 </section>
+{% endcomment %}
 </div>
 </article>
 
@@ -151,13 +155,14 @@ permalink: /projects/
 </ul>
 </section>
 <section class="project-outputs" data-type="review">
-<h3>Papers Under Review</h3>
+<h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., Fraser, N., & Steinhardt, H. C. Cues of commitment: Integration and naturalization support in Taiwan and South Korea. [R&amp;R at <em>British Journal of Political Science</em>] — <a href="https://github.com/scdenney/cues-east-asia" target="_blank" rel="noopener noreferrer" class="resource-link">Working paper</a></li>
 <li>Denney, S., van Dam, I., & Green, C. Persuasion and prejudice: Are South Korean attitudes toward immigration open to change? [R&amp;R at <em>International Migration</em>]</li>
 <li>Denney, S. Democracy and nationalism, reconsidered. [Under review at <em>European Journal of Political Research</em>] — <a href="https://github.com/scdenney/democracy-nationalism-reconsidered" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904542" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 </ul>
 </section>
+{% comment %} hidden 2026-12-02: only papers under review are shown
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
@@ -165,6 +170,7 @@ permalink: /projects/
 <li>Denney, S., & Steinhardt, H. C. Political Regimes and the Shape of Nationalism: A Conjoint Approach to the Content of National Identity in Mainland China and Taiwan. — <a href="/assets/preregistrations/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a> <a href="/assets/slides/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">APSA 2026 slides</a></li>
 </ul>
 </section>
+{% endcomment %}
 <section class="project-outputs" data-type="talk">
 <h3>Presentations</h3>
 <ul>
@@ -200,17 +206,19 @@ permalink: /projects/
 </dl>
 <p>Two studies use new data sources to examine North Korean politics and society. The first traces reform discourse in official North Korean texts from 1987 to 2020 and asks whether shifts in that discourse anticipate policy change. The second uses a household-registration extract covering Pyongyang's civilian population around 2008 to map how the regime sorts residents across the capital.</p>
 <section class="project-outputs" data-type="review">
-<h3>Papers Under Review</h3>
+<h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., & Ward, P. No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987–2020. [Under review at <em>Governance</em>]</li>
 </ul>
 </section>
+{% comment %} hidden 2026-12-02: only papers under review are shown
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., Breuker, R., & van de Pol, A. Sorting the Socialist Capital: A Residential Geography of Pyongyang from the Household Registry.</li>
 </ul>
 </section>
+{% endcomment %}
 <section class="project-outputs" data-type="talk">
 <h3>Presentations</h3>
 <ul>
@@ -283,7 +291,7 @@ permalink: /projects/
 </ul>
 </section>
 <section class="project-outputs" data-type="review">
-<h3>Papers Under Review</h3>
+<h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., Kelly, R., & Wolfe, D. Scaling for success? Coverage, timing, and the reach of Canadian federal innovation support. [R&amp;R at <em>Canadian Public Policy</em>] — <a href="https://github.com/scdenney/bigs-scaleups/blob/main/manuscripts/scaling-for-success.pdf" target="_blank" rel="noopener noreferrer" class="resource-link">Working paper</a></li>
 </ul>

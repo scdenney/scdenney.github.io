@@ -11,7 +11,7 @@ permalink: /research/
 <p class="page-intro">This page collects working papers, publications, and related scholarly output, with direct access to papers, replication materials, reports, and talks.</p>
 
 <details class="research-section">
-<summary id="working-papers"><h2>Papers Under Review</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
+<summary id="working-papers"><h2>Papers in Progress</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
 <div class="publication-list" id="working-papers-items">
 
 <p class="publication-item">
@@ -56,6 +56,7 @@ Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibra
 </div>
 </details>
 
+{% comment %} hidden 2026-12-02: only papers under review are shown
 <details class="research-section">
 <summary id="papers-in-progress"><h2>Papers in Progress</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
 <div class="publication-list" id="papers-in-progress-items">
@@ -81,6 +82,7 @@ Vu, V., Denney, S., Shahidi, F. V., & Jain, S. (2026). Adoption Without Disrupti
 </p>
 </div>
 </details>
+{% endcomment %}
 
 <details class="research-section">
 <summary id="journal-articles"><h2>Peer-Reviewed Journal Articles</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
