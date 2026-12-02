@@ -10,7 +10,7 @@ permalink: /research/
 
 <p class="page-intro">This page collects working papers, publications, and related scholarly output, with direct access to papers, replication materials, reports, and talks.</p>
 
-<details class="research-section" data-show-all>
+<details class="research-section">
 <summary id="working-papers"><h2>Papers Under Review</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
 <div class="publication-list" id="working-papers-items">
 
@@ -27,11 +27,19 @@ Denney, S., van Dam, I., & Green, C. (2026). Persuasion and prejudice: South Kor
 </p>
 
 <p class="publication-item">
-Denney, S., & Steinhardt, H. C. (2026). Measuring national identity with conjoint experiments using the case of Taiwan. Under review at <em>Political Behavior</em>. <a href="https://github.com/scdenney/natid-conjoint-taiwan" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7027118" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>.
 </p>
 
 <p class="publication-item">
-Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
+Denney, S. (2026). Persuading the nation: Liberal nationalist appeals in the United States, Germany, and South Korea. Under review at <em>Journal of Experimental Political Science</em>. <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
+</p>
+
+<p class="publication-item">
+Denney, S. (2026). Democracy and nationalism, reconsidered. Under review at <em>European Journal of Political Research</em>. <a href="https://github.com/scdenney/democracy-nationalism-reconsidered" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904542" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+</p>
+
+<p class="publication-item">
+Denney, S. (2026). What were they thinking? Open-text answers as a construct check in survey experiments. Under review at <em>Public Opinion Quarterly</em>. <a href="https://github.com/scdenney/opentext-construct-check-replication" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://github.com/scdenney/opentext-construct-check-replication/tree/main/opencheck" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">R package</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6912419" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
 <p class="publication-item">
@@ -43,7 +51,7 @@ Denney, S., & van de Pol, A. (2026). Constructing the nation: Identity and histo
 </p>
 
 <p class="publication-item">
-Denney, S. (2026). What were they thinking? Open-text answers as a construct check in survey experiments. Under review at <em>Public Opinion Quarterly</em>. <a href="https://github.com/scdenney/opentext-construct-check-replication" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://github.com/scdenney/opentext-construct-check-replication/tree/main/opencheck" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">R package</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6912419" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
 </p>
 </div>
 </details>
@@ -53,23 +61,15 @@ Denney, S. (2026). What were they thinking? Open-text answers as a construct che
 <div class="publication-list" id="papers-in-progress-items">
 
 <p class="publication-item">
-Denney, S. (2026). Democracy and nationalism, reconsidered. <a href="https://github.com/scdenney/democracy-nationalism-reconsidered" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904542" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
-</p>
-
-<p class="publication-item">
-Denney, S., & Steinhardt, H. C. (n.d.). Political Regimes and the Shape of Nationalism: A Conjoint Approach to the Content of National Identity in Mainland China and Taiwan. <a href="/assets/preregistrations/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
-</p>
-
-<p class="publication-item">
 Denney, S., & Trummel, T. (n.d.). Civic Fairness and the Evaluation of Individual Immigrants. <a href="/assets/preregistrations/civic-fairness/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
 </p>
 
 <p class="publication-item">
-Denney, S. (n.d.). A Survey Experiment on Creedal Nationalist Persuasion. <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
+Denney, S., & Steinhardt, H. C. (2026). Measuring national identity with conjoint experiments using the case of Taiwan. <a href="https://github.com/scdenney/natid-conjoint-taiwan" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7027118" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
 <p class="publication-item">
-Denney, S., & Ward, P. (n.d.). No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987–2020.
+Denney, S., & Steinhardt, H. C. (n.d.). Political Regimes and the Shape of Nationalism: A Conjoint Approach to the Content of National Identity in Mainland China and Taiwan. <a href="/assets/preregistrations/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
 </p>
 
 <p class="publication-item">

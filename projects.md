@@ -32,13 +32,13 @@ permalink: /projects/
 <h3>Papers Under Review</h3>
 <ul>
 <li>Denney, S. Governing Immigration by the Rules: Legal Procedure, Equal Treatment, and Public Support Across Four Countries. [Under review at <em>Comparative Political Studies</em>] — <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
+<li>Denney, S. Persuading the Nation: Liberal Nationalist Appeals in the United States, Germany, and South Korea. [Under review at <em>Journal of Experimental Political Science</em>] — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
 </ul>
 </section>
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S., & Trummel, T. Civic Fairness and the Evaluation of Individual Immigrants. — <a href="/assets/preregistrations/civic-fairness/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
-<li>Denney, S. A Survey Experiment on Creedal Nationalist Persuasion. — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
 </ul>
 </section>
 <section class="project-outputs" data-type="talk">
@@ -154,14 +154,14 @@ permalink: /projects/
 <h3>Papers Under Review</h3>
 <ul>
 <li>Denney, S., Fraser, N., & Steinhardt, H. C. Cues of commitment: Integration and naturalization support in Taiwan and South Korea. [R&amp;R at <em>British Journal of Political Science</em>] — <a href="https://github.com/scdenney/cues-east-asia" target="_blank" rel="noopener noreferrer" class="resource-link">Working paper</a></li>
-<li>Denney, S., & Steinhardt, H. C. Measuring national identity with conjoint experiments using the case of Taiwan. [Under review at <em>Political Behavior</em>] — <a href="https://github.com/scdenney/natid-conjoint-taiwan" target="_blank" rel="noopener noreferrer" class="resource-link">Working paper</a></li>
 <li>Denney, S., van Dam, I., & Green, C. Persuasion and prejudice: Are South Korean attitudes toward immigration open to change? [R&amp;R at <em>International Migration</em>]</li>
+<li>Denney, S. Democracy and nationalism, reconsidered. [Under review at <em>European Journal of Political Research</em>] — <a href="https://github.com/scdenney/democracy-nationalism-reconsidered" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904542" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 </ul>
 </section>
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
-<li>Denney, S. Democracy and nationalism, reconsidered. — <a href="https://github.com/scdenney/democracy-nationalism-reconsidered" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6904542" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
+<li>Denney, S., & Steinhardt, H. C. Measuring national identity with conjoint experiments using the case of Taiwan. — <a href="https://github.com/scdenney/natid-conjoint-taiwan" target="_blank" rel="noopener noreferrer" class="resource-link">Working paper</a></li>
 <li>Denney, S., & Steinhardt, H. C. Political Regimes and the Shape of Nationalism: A Conjoint Approach to the Content of National Identity in Mainland China and Taiwan. — <a href="/assets/preregistrations/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a> <a href="/assets/slides/political-regimes-nationalism/" target="_blank" rel="noopener noreferrer" class="resource-link">APSA 2026 slides</a></li>
 </ul>
 </section>
@@ -199,10 +199,15 @@ permalink: /projects/
 <div><dt>Collaborators</dt><dd>Peter Ward (Sejong Institute), Remco Breuker (Leiden University), Aron van de Pol (Leiden University)</dd></div>
 </dl>
 <p>Two studies use new data sources to examine North Korean politics and society. The first traces reform discourse in official North Korean texts from 1987 to 2020 and asks whether shifts in that discourse anticipate policy change. The second uses a household-registration extract covering Pyongyang's civilian population around 2008 to map how the regime sorts residents across the capital.</p>
+<section class="project-outputs" data-type="review">
+<h3>Papers Under Review</h3>
+<ul>
+<li>Denney, S., & Ward, P. No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987–2020. [Under review at <em>Governance</em>]</li>
+</ul>
+</section>
 <section class="project-outputs" data-type="progress">
 <h3>Papers in Progress</h3>
 <ul>
-<li>Denney, S., & Ward, P. No Previews in Pyongyang: Reform Discourse and Policy Change in North Korea, 1987–2020.</li>
 <li>Denney, S., Breuker, R., & van de Pol, A. Sorting the Socialist Capital: A Residential Geography of Pyongyang from the Household Registry.</li>
 </ul>
 </section>
