@@ -27,7 +27,7 @@ Denney, S., van Dam, I., & Green, C. (2026). Persuasion and prejudice: South Kor
 </p>
 
 <p class="publication-item">
-Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>.
+Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780282" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
 <p class="publication-item">
