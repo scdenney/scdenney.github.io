@@ -38,7 +38,9 @@ Denney, S., & Trummel, T. (2026). Only in America? Civic fairness and immigrant 
 Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
 </p>
 
-{% comment %} hidden 2026-12-05: only the R&Rs, the two NWO papers and the JCSS paper are shown
+<details class="more-papers">
+<summary>Show 5 more papers under review</summary>
+<div class="publication-list">
 
 <p class="publication-item">
 Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780282" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
@@ -59,7 +61,9 @@ Denney, S. (2026). What were they thinking? Open-text answers as a construct che
 <p class="publication-item">
 Denney, S., & van de Pol, A. (2026). Constructing the nation: Identity and historical narratives in South Korean history textbooks. Under review at <em>Nations and Nationalism</em>. <a href="https://github.com/aronvandepol/constructing-the-nationx" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6966183" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
-{% endcomment %}
+
+</div>
+</details>
 </div>
 </details>
 
