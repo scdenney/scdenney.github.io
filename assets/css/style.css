@@ -1255,7 +1255,7 @@ details.research-section[open] > summary::after {
   transform: none;
 }
 
-.research-section.is-collapsed .publication-list .publication-item:nth-child(n + 6) {
+.research-section.is-collapsed .publication-list .publication-item.is-extra {
   display: none;
 }
 

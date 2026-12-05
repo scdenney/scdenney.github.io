@@ -128,8 +128,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
   document.querySelectorAll('.research-section').forEach(function (section) {
     var items = section.querySelectorAll('.publication-item');
+    var visible = parseInt(section.getAttribute('data-visible'), 10) || 5;
 
-    if (section.hasAttribute('open') || section.hasAttribute('data-show-all') || items.length <= 5) return;
+    if (section.hasAttribute('open') || section.hasAttribute('data-show-all') || items.length <= visible) return;
+
+    Array.prototype.forEach.call(items, function (item, index) {
+      if (index >= visible) item.classList.add('is-extra');
+    });
 
     section.classList.add('is-collapsible', 'is-collapsed');
 
@@ -140,14 +145,14 @@ document.addEventListener('DOMContentLoaded', function () {
     button.className = 'show-more-btn';
     button.setAttribute('aria-expanded', 'false');
     button.setAttribute('aria-controls', publicationList.id);
-    button.textContent = 'Show ' + (items.length - 5) + ' more';
+    button.textContent = 'Show ' + (items.length - visible) + ' more';
     publicationList.appendChild(button);
 
     button.addEventListener('click', function () {
       var isCollapsed = section.classList.toggle('is-collapsed');
 
       button.setAttribute('aria-expanded', String(!isCollapsed));
-      button.textContent = isCollapsed ? 'Show ' + (items.length - 5) + ' more' : 'Show fewer';
+      button.textContent = isCollapsed ? 'Show ' + (items.length - visible) + ' more' : 'Show fewer';
     });
   });
 

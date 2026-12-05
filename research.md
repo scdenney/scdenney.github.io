@@ -10,7 +10,7 @@ permalink: /research/
 
 <p class="page-intro">This page collects working papers, publications, and related scholarly output, with direct access to papers, replication materials, reports, and talks.</p>
 
-<details class="research-section">
+<details class="research-section" data-visible="6">
 <summary id="working-papers"><h2>Papers in Progress</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
 <div class="publication-list" id="working-papers-items">
 
@@ -38,10 +38,6 @@ Denney, S., & Trummel, T. (2026). Only in America? Civic fairness and immigrant 
 Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
 </p>
 
-<details class="more-papers">
-<summary>Show 5 more papers under review</summary>
-<div class="publication-list">
-
 <p class="publication-item">
 Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780282" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
@@ -61,9 +57,6 @@ Denney, S. (2026). What were they thinking? Open-text answers as a construct che
 <p class="publication-item">
 Denney, S., & van de Pol, A. (2026). Constructing the nation: Identity and historical narratives in South Korean history textbooks. Under review at <em>Nations and Nationalism</em>. <a href="https://github.com/aronvandepol/constructing-the-nationx" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6966183" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
-
-</div>
-</details>
 </div>
 </details>
 
