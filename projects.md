@@ -32,17 +32,10 @@ permalink: /projects/
 <h3>Papers in Progress</h3>
 <ul>
 <li>Denney, S. Governing Immigration by the Rules: Legal Procedure, Equal Treatment, and Public Support Across Four Countries. [Under review at <em>Comparative Political Studies</em>] — <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
+<li>Denney, S., & Trummel, T. Only in America? Civic Fairness and Immigrant Evaluation in Four Countries. [Under review at <em>American Journal of Political Science</em>] — <a href="https://osf.io/smb4a/?view_only=d5a4ea8e985c41feb78b9ea2efbec7e9" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788260" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 <li>Denney, S. Persuading the Nation: Liberal Nationalist Appeals in the United States, Germany, and South Korea. [Under review at <em>Journal of Experimental Political Science</em>] — <a href="/assets/preregistrations/creedal-persuasion/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776920" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a></li>
 </ul>
 </section>
-{% comment %} hidden 2026-12-02: only papers under review are shown
-<section class="project-outputs" data-type="progress">
-<h3>Papers in Progress</h3>
-<ul>
-<li>Denney, S., & Trummel, T. Civic Fairness and the Evaluation of Individual Immigrants. — <a href="/assets/preregistrations/civic-fairness/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a></li>
-</ul>
-</section>
-{% endcomment %}
 <section class="project-outputs" data-type="talk">
 <h3>Presentations</h3>
 <ul>

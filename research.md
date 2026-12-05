@@ -27,6 +27,20 @@ Denney, S., van Dam, I., & Green, C. (2026). Persuasion and prejudice: South Kor
 </p>
 
 <p class="publication-item">
+Denney, S. (2026). Governing immigration by the rules: Legal procedure, equal treatment, and public support across four countries. Under review at <em>Comparative Political Studies</em>. <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+</p>
+
+<p class="publication-item">
+Denney, S., & Trummel, T. (2026). Only in America? Civic fairness and immigrant evaluation in four countries. Under review at <em>American Journal of Political Science</em>. <a href="https://osf.io/smb4a/?view_only=d5a4ea8e985c41feb78b9ea2efbec7e9" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788260" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+</p>
+
+<p class="publication-item">
+Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
+</p>
+
+{% comment %} hidden 2026-12-05: only the R&Rs, the two NWO papers and the JCSS paper are shown
+
+<p class="publication-item">
 Denney, S., & Ward, P. (2026). No previews in Pyongyang: Reform discourse and policy change in North Korea, 1987–2020. Under review at <em>Governance</em>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7780282" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
@@ -43,16 +57,9 @@ Denney, S. (2026). What were they thinking? Open-text answers as a construct che
 </p>
 
 <p class="publication-item">
-Denney, S. (2026). Governing immigration by the rules: Legal procedure, equal treatment, and public support across four countries. Under review at <em>Comparative Political Studies</em>. <a href="/assets/preregistrations/procedural-legitimacy/" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7564458" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
-</p>
-
-<p class="publication-item">
 Denney, S., & van de Pol, A. (2026). Constructing the nation: Identity and historical narratives in South Korean history textbooks. Under review at <em>Nations and Nationalism</em>. <a href="https://github.com/aronvandepol/constructing-the-nationx" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6966183" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
-
-<p class="publication-item">
-Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications. Under review at <em>Journal of Computational Social Science</em>. <a href="https://arxiv.org/abs/2610.06625" target="_blank" rel="noopener noreferrer" class="resource-link">arXiv</a>
-</p>
+{% endcomment %}
 </div>
 </details>
 
@@ -60,10 +67,6 @@ Denney, S., & DiGiuseppe, M. (2026). JEV versus LLMs: Accuracy, Cost and Calibra
 <details class="research-section">
 <summary id="papers-in-progress"><h2>Papers in Progress</h2><span class="research-section__arrow" aria-hidden="true"></span></summary>
 <div class="publication-list" id="papers-in-progress-items">
-
-<p class="publication-item">
-Denney, S., & Trummel, T. (n.d.). Civic Fairness and the Evaluation of Individual Immigrants. <a href="/assets/preregistrations/civic-fairness/" target="_blank" rel="noopener noreferrer" class="resource-link">Pre-registration</a>
-</p>
 
 <p class="publication-item">
 Denney, S., & Steinhardt, H. C. (2026). Measuring national identity with conjoint experiments using the case of Taiwan. <a href="https://github.com/scdenney/natid-conjoint-taiwan" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">GitHub</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7027118" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
