@@ -31,7 +31,7 @@ Denney, S. (2026). Governing immigration by the rules: Legal procedure, equal tr
 </p>
 
 <p class="publication-item">
-Denney, S., & Trummel, T. (2026). Only in America? Civic fairness and immigrant evaluation in four countries. Under review at <em>American Journal of Political Science</em>. <a href="https://osf.io/smb4a/?view_only=d5a4ea8e985c41feb78b9ea2efbec7e9" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788260" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
+Denney, S., & Trummel, T. (2026). Only in America? Civic fairness and immigrant evaluation in four countries. Under review at <em>American Political Science Review</em>. <a href="https://osf.io/smb4a/?view_only=d5a4ea8e985c41feb78b9ea2efbec7e9" target="_blank" rel="noopener noreferrer" class="resource-link" style="margin-right: 0;">Pre-registration</a> <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788260" target="_blank" rel="noopener noreferrer" class="resource-link">SSRN</a>
 </p>
 
 <p class="publication-item">
